@@ -93,6 +93,12 @@ include:
 exclude:
 ignore:
 
+# Markdown
+## KaTeX 数学公式由 markdown-it 在构建时渲染
+markdown:
+  plugins:
+    - '@renbaoshuo/markdown-it-katex'
+
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
